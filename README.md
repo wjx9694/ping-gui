@@ -2,6 +2,10 @@
 
 Windows 桌面 Ping 图形工具，使用 Rust 纯 Win32 API 编写，**零第三方依赖**，编译后只有一个约 700 KB 的绿色 exe。
 
+## 界面预览
+
+![ping-gui 主界面](screenshot.png)
+
 ## 功能
 
 - **开始 / 持续**：输入 IP 或域名及 ping 参数（默认 `-n 4`）执行 ping；「持续」自动转换为 `ping -t` 持续测试，自动去掉参数中的 `-n <次数>` 以免冲突。
