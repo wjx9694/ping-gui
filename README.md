@@ -18,7 +18,7 @@ Windows 桌面 Ping 图形工具，使用 Rust 纯 Win32 API 编写，**零第�
 
 ## 直接使用
 
-下载 `ping-gui.exe` 双击运行即可，无需安装 Rust 或任何运行库（仅依赖 Windows 系统自带的 user32 / gdi32 / kernel32 和 `ping.exe`）。
+从 [Releases 下载 ping-gui.exe](https://github.com/wjx9694/ping-gui/releases/download/v1.0.0/ping-gui.exe)，双击运行即可，无需安装 Rust 或任何运行库（仅依赖 Windows 系统自带的 user32 / gdi32 / kernel32 和 `ping.exe`）。
 
 - 适用：Windows 10 / 11（64 位）；Windows 7 可能缺少系统同步 API 而无法启动。
 - 未做代码签名，首次运行可能出现 SmartScreen 提示，选择「更多信息 → 仍要运行」。
